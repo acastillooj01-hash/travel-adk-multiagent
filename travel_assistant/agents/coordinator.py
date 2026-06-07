@@ -1,4 +1,5 @@
-from google.adk.agents import Agent
+from google.adk.agents import Agent  # <--- ESTA LÍNEA SE HABÍA BORRADO
+
 from travel_assistant.agents.budget import budget_agent
 from travel_assistant.agents.itinerary import itinerary_agent
 from travel_assistant.agents.risk import risk_reviewer_agent
